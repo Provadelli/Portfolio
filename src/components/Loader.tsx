@@ -5,7 +5,7 @@
    máx. 5s) preenche o "P"; no fim, uma cortina rápida sobe e revela o hero. */
 import { useEffect, useRef, useState } from "react";
 import { useI18n } from "@/components/I18nProvider";
-import { LogoP } from "@/components/svg/LogoP";
+import { LOGO_VIEWBOX, LogoP } from "@/components/svg/LogoP";
 import { LOADER_DONE } from "@/lib/loader-state";
 
 export const LOADER_SCRIPT = `(function(r){var s=false;try{s=sessionStorage.getItem("loaderSeen")==="1"}catch(e){}r.classList.add(s?"no-loader":"is-loading")})(document.documentElement);`;
@@ -81,8 +81,8 @@ export function Loader(){
       <div className="loader" ref={el} aria-hidden="true">
         <div className="relative z-2 flex w-[min(200px,calc(100vw-48px))] flex-col items-center">
           <span className="loader__letter mb-8">
-            <svg className="lp--ghost" viewBox="360 270 560 700" focusable="false"><LogoP /></svg>
-            <span className="loader__fill"><svg className="lp--fill" viewBox="360 270 560 700" focusable="false"><LogoP /></svg></span>
+            <svg className="lp--ghost" viewBox={LOGO_VIEWBOX} focusable="false"><LogoP /></svg>
+            <span className="loader__fill"><svg className="lp--fill" viewBox={LOGO_VIEWBOX} focusable="false"><LogoP /></svg></span>
           </span>
           <span className="loader__bar"><span /></span>
         </div>

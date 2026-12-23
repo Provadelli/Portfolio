@@ -45,9 +45,10 @@ export const baseMetadata: Metadata = {
     googleBot: { index: true, follow: true, "max-snippet": -1, "max-image-preview": "large", "max-video-preview": -1 }
   },
   formatDetection: { telephone: false, address: false, email: false },
+  // ?v=: troque ao mudar os ícones, para o navegador não usar os antigos do cache
   icons: {
-    icon: [{ url: "/favicon.svg", type: "image/svg+xml" }, { url: "/favicon-32.png", type: "image/png", sizes: "32x32" }],
-    apple: "/apple-touch-icon.png"
+    icon: [{ url: "/favicon.svg?v=2", type: "image/svg+xml" }, { url: "/favicon-32.png?v=2", type: "image/png", sizes: "32x32" }],
+    apple: "/apple-touch-icon.png?v=2"
   },
   verification: { google: ["8B7v2AZ4nAn4hYupG0ftbxG3kS5an6nL5yj6rCqhlgE", "zPtdKjN_3QuKkqSLUW_EALFVDwlUtGf4m08fvN7W5JA"] }
 };
