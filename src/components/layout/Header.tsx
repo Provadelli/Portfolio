@@ -6,7 +6,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState, type MouseEvent, type ReactNode } from "react";
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "motion/react";
 import { useI18n } from "@/components/I18nProvider";
-import { LogoP } from "@/components/svg/LogoP";
+import { LOGO_VIEWBOX_COMPACT, LogoP } from "@/components/svg/LogoP";
 import { href } from "@/lib/i18n";
 import { EASE_BRAND } from "@/lib/motion";
 import { lockScroll, scrollToTop } from "@/lib/scroll";
@@ -104,7 +104,7 @@ export function Header(){
           transition={animReady ? FOLD : { duration: 0 }}
         >
           <Link href={href(lang)} prefetch={false} className="pill-logo" aria-label={t.home_label} onClick={toTop}>
-            <svg viewBox="360 270 560 700" aria-hidden="true" focusable="false"><LogoP /></svg>
+            <svg viewBox={LOGO_VIEWBOX_COMPACT} aria-hidden="true" focusable="false"><LogoP compact /></svg>
           </Link>
 
           <Fold show={!small} className="max-lg:hidden">
